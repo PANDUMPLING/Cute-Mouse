@@ -1,0 +1,32 @@
+# 构建结果、压缩包与旧版备份
+/发布版/
+/历史版本/
+[Bb]in/
+[Oo]bj/
+*.zip
+*.exe
+*.pdb
+*.dll
+
+# 本机设置、指针方案和临时文件
+*.ini
+*.reg
+*.log
+*.tmp
+*.bak
+*.lnk
+.env
+.env.*
+*.pfx
+*.key
+*.pem
+
+# 编辑器和系统文件
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+Thumbs.db
+Desktop.ini
+.DS_Store
